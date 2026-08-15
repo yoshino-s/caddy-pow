@@ -1,3 +1,5 @@
+
+
 # Caddy Pow
 
 > Inspired by https://github.com/Xe/x/blob/master/cmd/anubis/
@@ -30,7 +32,7 @@ With Configs
 ```caddy
 :8080 {
     pow {
-        robots_txt # enable /robots.txt to ban ai spider
+        robots_txt # enable /robots.txt and /.well-known/route.txt
         difficulty 4 # set pow difficulty, default 4
         cookie_name "pow" # set pow cookie name, default "pow"
     }
